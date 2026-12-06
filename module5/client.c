@@ -7,15 +7,14 @@
 #include <unistd.h>
 
 int main(int argc, char const* arg[])
-{
-    // create server socket 
+
     int serverSocketID = socket(AF_INET, SOCK_STREAM, 0);
     if (serverSocketID == -1) {
         perror("socket");
         return 1;
     }
 
-    // define server address
+
     struct sockaddr_in serverAddr;
     serverAddr.sin_family = AF_INET;
     serverAddr.sin_port = htons(9001);
@@ -39,7 +38,6 @@ int main(int argc, char const* arg[])
 
     requestedFile[strcspn(requestedFile, "\r\n")] = '\0';
 
-    // Send the filename, including its ending '\0', to the server.
     size_t filenameLength = strlen(requestedFile) + 1;
     size_t totalSent = 0;
     while (totalSent < filenameLength) {
@@ -57,7 +55,6 @@ int main(int argc, char const* arg[])
         totalSent += (size_t)bytesSent;
     }
 
-    // Receive the file in chunks. The server limits files to 2048 bytes.
     char serverMsg[2049];
     size_t totalReceived = 0;
     ssize_t bytesReceived;
