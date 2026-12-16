@@ -14,3 +14,4 @@ Pros and Cons of Your Solution:
     database is that you have to enter the event information manually on your own and then this management calendar system is designed for basic things 
     so not very complex things
 
+Demo Video Link: https://mediaspace.umn.edu/media/t/1_5b0n0r8m 
