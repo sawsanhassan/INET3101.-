@@ -2,7 +2,7 @@ Problem Statement:
 	The Calendar management system is a system that helps allows people to be able to organize their events they can add view added and delete these events. 
   The calendar management system also is able to save event information in the database so that the information is still there unavailable when you close 
   and open it again.
-Design and Architecture Details
+Design and Architecture Details:
     It allows users to use a menu to choose what they wanna do. It also includes ad events, view, events, edit events, and delete events. Add events would 
     allow them to add the name start time and time date, and place view event it shows all the events in their information edit events allows them to edit an 
     existing one and then delete it allows them to delete the event the calendar management system is organized into main.C calendar_systems.C calendar_systems.H 
